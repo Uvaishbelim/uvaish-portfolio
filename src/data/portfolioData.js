@@ -5,7 +5,7 @@ export const profile = {
     location: "Ahmedabad, Gujarat, India",
     // Add your public email here to show an Email card and a mailto link.
     // Leave it empty ("") and the Email card is hidden.
-    email: "",
+    email: "uvaishk312@gmail.com",
     github: "https://github.com/Uvaishbelim",
     linkedin: "https://www.linkedin.com/in/uvaish-belim-79034b31a/",
     // Put your PDF at: public/resume/Uvaish_resume.pdf
