@@ -9,8 +9,8 @@ export const profile = {
     github: "https://github.com/Uvaishbelim",
     linkedin: "https://www.linkedin.com/in/uvaish-belim-79034b31a/",
     // Put your PDF at: public/resume/Uvaish_resume.pdf
-    resumeUrl: `${import.meta.env.BASE_URL}resume/Uvaish_resume.pdf`,
-    resumeFileName: "Uvaish_Belim_Resume.pdf",
+    resumeUrl: `${import.meta.env.BASE_URL}resume/Uvaish_CV.pdf`,
+    resumeFileName: "Uvaish_CV.pdf",
   };
   
   export const navLinks = [
